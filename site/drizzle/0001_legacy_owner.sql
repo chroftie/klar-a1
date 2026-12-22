@@ -1,0 +1,1 @@
+ALTER TABLE progress ADD COLUMN legacy_owner INTEGER NOT NULL DEFAULT 1;

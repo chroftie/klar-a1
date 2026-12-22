@@ -1,6 +1,8 @@
 # Klar
 
-Klar, Türkçe destekli Almanca A1 ve Goethe Start Deutsch 1 çalışma uygulamasıdır. Statik bir PWA olarak GitHub Pages üzerinde çalışır.
+Klar, Türkçe destekli Almanca A1 ve Goethe Start Deutsch 1 çalışma uygulamasıdır. Güncel uygulamanın kaynak kodu [site/](site/) klasöründe. Kitap alıştırmaları, otomatik yanıt kontrolü ve hesaplar arası veri ayrımı bu sürümde yer alıyor.
+
+Depo kökündeki statik sürüm GitHub Pages üzerinde çalışır. Aşağıdaki kullanım adımları bu sürüm içindir.
 
 ## Kullanım
 

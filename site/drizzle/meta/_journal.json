@@ -1,0 +1,8 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {"idx": 0, "version": "6", "when": 1794412800000, "tag": "0000_progress", "breakpoints": true},
+    {"idx": 1, "version": "6", "when": 1794416400000, "tag": "0001_legacy_owner", "breakpoints": true}
+  ]
+}
